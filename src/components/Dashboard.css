@@ -1,0 +1,13 @@
+h1 {
+    color: white;
+    background-color: green;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
